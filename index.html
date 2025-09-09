@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>SportsDB - Busca de Eventos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>⚽ SportsDB - Busca de Eventos</h1>
+    <p>Busque eventos esportivos pelo nome ou escolha abaixo</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <input type="text" id="searchInput" placeholder="Ex: Arsenal_vs_Chelsea, Flamengo, Barcelona..." />
+      <button id="searchBtn">Buscar</button>
+
+      <label>
+        Exemplos:
+        <select id="exampleSelect">
+          <option value="">-- Selecione um exemplo --</option>
+          <option value="Arsenal_vs_Chelsea">Arsenal vs Chelsea</option>
+          <option value="Barcelona_vs_Real_Madrid">Barcelona vs Real Madrid</option>
+          <option value="Flamengo_vs_Fluminense">Flamengo vs Fluminense</option>
+          <option value="Milan_vs_Inter">Milan vs Inter</option>
+          <option value="Atlético_MG_vs_Cruzeiro">Atlético MG vs Cruzeiro</option>
+          <option value="Boca_Juniors_vs_River_Plate">Boca Juniors vs River Plate</option>
+        </select>
+      </label>
+    </section>
+
+    <section id="results" class="grid"></section>
+  </main>
+
+  <footer>
+    <small>Dados fornecidos pela <a href="https://www.thesportsdb.com/" target="_blank">TheSportsDB API</a></small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
